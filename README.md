@@ -1,6 +1,6 @@
 # 3D-printed case for the Icepi Zero 45F on the MiSTle Icepi carrier
 
-Version 1.5
+Version 1.6
 
 A two-part snap-fit case for the [Icepi Zero](https://github.com/cheyao/icepi-zero) mounted on the
 [MiSTle Icepi carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier).
@@ -14,9 +14,8 @@ About 49 x 95 x 26 mm.
 
 These show earlier prints, so small details differ from the current files.
 
-| | |
+| Board in the lid | Inside of the lid with an M3 insert |
 |---|---|
-| ![USB-C and HDMI side](photos/port-side.jpg) | ![USB and HDMI connector](photos/usb-hdmi-side.jpg) |
 | ![Board in the lid](photos/board-in-lid.jpg) | ![Inside of the lid with an M3 insert](photos/lid-inside.jpg) |
 
 ## What you need
