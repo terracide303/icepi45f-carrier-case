@@ -1,18 +1,20 @@
 # 3D-printed case for the Icepi Zero 45F on the MiSTle Icepi carrier
 
-Version 1.7
+Version 1.8
 
 A two-part snap-fit case for the [Icepi Zero](https://github.com/cheyao/icepi-zero) mounted on the
 [MiSTle Icepi carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier).
 About 49 x 95 x 26 mm.
 
-![The finished case](photos/finished.jpg)
+![Front: DB9 and USB](photos/front.jpg)
 
-![Renders](photos/preview.png)
+![Back: USB-C and HDMI](photos/back.jpg)
 
-## Photos of test prints
+![Top](photos/top.jpg)
 
-These show earlier prints, so small details differ from the current files.
+## Inside
+
+These two photos show earlier prints, so small details differ from the current files.
 
 | Board in the lid | Inside of the lid with an M3 insert |
 |---|---|
@@ -39,8 +41,6 @@ These show earlier prints, so small details differ from the current files.
 4. Press the lid straight down until all four clips click (two at each end).
 5. Optional: fit the two M3 screws from below.
 6. Insert the microSD card after closing the case.
-
-![Inside of lid and base](photos/inside.png)
 
 ## Using it
 
