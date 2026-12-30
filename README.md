@@ -1,12 +1,14 @@
 # 3D-printed case for the Icepi Zero 45F on the MiSTle Icepi carrier
 
-Version 1.3
+Version 1.4
 
 A two-part snap-fit case for the [Icepi Zero](https://github.com/cheyao/icepi-zero) mounted on the
 [MiSTle Icepi carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier).
 About 49 x 95 x 26 mm.
 
 This is an unofficial case. It is not made or endorsed by the MiSTle or Icepi Zero projects.
+
+![The finished case](photos/finished.jpg)
 
 ![Renders](photos/preview.png)
 
@@ -23,8 +25,8 @@ These show earlier prints, so small details differ from the current files.
 
 - `stl/icepi45f_lid.stl` and `stl/icepi45f_base.stl`
 - The Icepi Zero on its carrier, with its three M2.5 nuts
-- Optional: 2 x M3 brass heat-set insert and 2 x M3x10 screw. The screw head sits in a flat 5.1 mm
-  recess, 3 mm deep, so the head must be 5 mm or smaller (a standard 5.5 mm socket head does not fit).
+- Optional: 2 x M3 brass heat-set insert and 2 x M3 countersunk screw. M3x12 is what we use;
+  8 mm also fits, but check that it really grips the insert.
 
 STEP files are in `cad/` if you want to change something.
 
@@ -54,7 +56,7 @@ STEP files are in `cad/` if you want to change something.
 
 ## Status
 
-The case has been printed several times and improved from those prints. Version 1.3 has smaller
+The case has been printed several times and improved from those prints. Version 1.3 introduced smaller
 microSD scoops; that change has not been test-printed yet.
 
 The nut size is assumed to be M2.5, and the relief in the base for the solder tails under the
