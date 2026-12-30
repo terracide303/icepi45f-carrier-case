@@ -1,6 +1,6 @@
 # 3D-printed case for the Icepi Zero 45F on the MiSTle Icepi carrier
 
-Version 1.6
+Version 1.7
 
 A two-part snap-fit case for the [Icepi Zero](https://github.com/cheyao/icepi-zero) mounted on the
 [MiSTle Icepi carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier).
@@ -24,8 +24,6 @@ These show earlier prints, so small details differ from the current files.
 - The Icepi Zero on its carrier, with its three M2.5 nuts
 - Optional: 2 x M3 brass heat-set insert and 2 x M3 countersunk screw. M3x12 is what we use;
   8 mm also fits, but check that it really grips the insert.
-
-STEP files are in `cad/` if you want to change something.
 
 ## Printing
 
