@@ -1,12 +1,10 @@
 # 3D-printed case for the Icepi Zero 45F on the MiSTle Icepi carrier
 
-Version 1.4
+Version 1.5
 
 A two-part snap-fit case for the [Icepi Zero](https://github.com/cheyao/icepi-zero) mounted on the
 [MiSTle Icepi carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier).
 About 49 x 95 x 26 mm.
-
-This is an unofficial case. It is not made or endorsed by the MiSTle or Icepi Zero projects.
 
 ![The finished case](photos/finished.jpg)
 
